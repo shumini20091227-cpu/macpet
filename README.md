@@ -1,63 +1,72 @@
+
 # MacPet
 
-桌面宠物，提供 macOS 版和 Windows 原生适配版，支持透明悬浮、GIF 动画表情、省电播放和表情管理。
+A desktop pet application available for macOS and natively adapted for Windows, featuring transparent floating windows, animated GIF expressions, power-saving playback, and expression management.
 
-## 两种侧重点，按需选择
+## Two Editions, Choose What Suits You
 
-- **经典陪伴版 1.2.2**：侧重安静的桌面陪伴，支持 macOS / Windows，保留原有下载。
-- **互动番外版 2.0 Beta（目前仅 Mac）**：侧重打字互动。在右键「键盘互动」里自选任意表情；打字时临时切换，停键 **0.5 秒**后恢复原表情。这是并行的衍生版本，不替代经典版。
+- **Classic Companion Edition 1.2.2**: Designed for quiet desktop companionship. Available for both macOS and Windows, with existing downloads retained.
+- **Interactive Edition 2.0 Beta (Currently Mac Only)**: Designed for keyboard interaction. Select any expression under "Keyboard Interaction" in the right-click menu. The pet temporarily switches expressions while you type and returns to its previous expression **0.5 seconds** after you stop typing. This is a parallel spin-off edition and does not replace the Classic Edition.
 
-[下载 Mac 互动版](https://github.com/shumini20091227-cpu/macpet/releases/tag/interactive-v2.0.0-beta.2) · [互动版说明](Interactive/README-互动版.md)
+[Download Mac Interactive Edition](https://github.com/shumini20091227-cpu/macpet/releases/tag/interactive-v2.0.0-beta.2) · [Interactive Edition Documentation](Interactive/README-互动版.md)
 
-互动版使用独立应用身份和数据目录，可与经典版并存；内置相同 9 个 GIF，额外导入的表情需另行导入。首次启用键盘联动需允许 macOS「输入监控」权限；只检测按键活动，不记录输入内容。系统安全输入状态可能暂停联动。
+The Interactive Edition uses a separate application identity and data directory, allowing it to coexist with the Classic Edition. It includes the same 9 built-in GIF expressions, but additional expressions must be imported separately.
 
-互动版 Beta 2 修复授权后监听不自动恢复的问题，并新增监听状态提示。升级后若仍不联动，请在输入监控中移除旧条目、重新添加当前应用并重启；临时签名的新版可能无法继承旧权限。
+Enabling keyboard interaction for the first time requires macOS "Input Monitoring" permission. The application only detects keyboard activity and does not record input content. macOS Secure Input may temporarily suspend keyboard interaction.
 
-## Windows 版
+Interactive Edition Beta 2 fixes an issue where keyboard monitoring failed to resume automatically after permission was granted and introduces monitoring status indicators. If keyboard interaction still does not work after upgrading, remove the old entry from Input Monitoring, add the current application again, and restart it. New versions with temporary signatures may not inherit previously granted permissions.
 
-Windows 适配保持 macOS v1.2.2 的全部现有功能，共用同一套 9 个表情及鹦鹉图标，macOS 版保持不变。
-下载入口：[Windows Release](https://github.com/shumini20091227-cpu/macpet/releases/tag/windows-v1.2.2)。选择 x64（普通 Intel/AMD 电脑）或 ARM64，完整解压后双击 `MacPet.exe`，无需另装运行环境。
-隐藏后双击系统托盘中的鹦鹉图标恢复；详细说明和验证范围见 [Windows/README.md](Windows/README.md)。
+## Windows Edition
 
-## macOS 下载与安装
+The Windows adaptation retains all existing features of macOS v1.2.2, sharing the same 9 expressions and parrot application icon. The macOS edition remains unchanged.
 
-在 [GitHub Releases](https://github.com/shumini20091227-cpu/macpet/releases) 下载最新的 `MacPet-1.2.2-universal.zip`。
+Download: [Windows Release](https://github.com/shumini20091227-cpu/macpet/releases/tag/windows-v1.2.2). Choose x64 (for standard Intel/AMD computers) or ARM64, fully extract the archive, and double-click `MacPet.exe`. No additional runtime installation is required.
 
-1. 解压压缩包。
-2. 将 `MacPet.app` 拖入「应用程序」。
-3. 双击启动。macOS 14 及以上，支持 Apple Silicon 和 Intel Mac，无需安装 Swift 或 Xcode。
+After hiding the pet, double-click the parrot icon in the system tray to restore it. For detailed instructions and verification coverage, see [Windows/README.md](Windows/README.md).
 
-此版本没有 Developer ID 签名和 Apple 公证，首次打开可能被 Gatekeeper 拦截；请先核对下载来源。系统可能提供右键「打开」，或需要在「系统设置 → 隐私与安全性」允许打开。能否直接启动取决于系统安全设置；不要关闭整个系统的安全保护。
+## macOS Download and Installation
 
-升级前请退出旧版，再替换应用。已导入表情、删除状态及偏好保留在本机；不会覆盖现有同 ID 表情。
+Download the latest `MacPet-1.2.2-universal.zip` from [GitHub Releases](https://github.com/shumini20091227-cpu/macpet/releases).
+
+1. Extract the ZIP archive.
+2. Drag `MacPet.app` into the Applications folder.
+3. Double-click to launch. Requires macOS 14 or later and supports both Apple Silicon and Intel Macs. No installation of Swift or Xcode is required.
+
+This version is not signed with a Developer ID or notarized by Apple, so Gatekeeper may block it on the first launch. Verify the download source before proceeding. macOS may provide an "Open" option in the right-click menu, or you may need to allow the application under "System Settings → Privacy & Security". Whether the application can launch directly depends on your system security settings. Do not disable system-wide security protections.
+
+Before upgrading, quit the previous version and replace the application. Imported expressions, deletion states, and preferences are stored locally. Existing expressions with the same ID will not be overwritten.
 
 ## v1.2.2
 
-新增透明鹦鹉应用图标，Finder、Dock 和安装后的应用均使用该图标。
+Introduces a new transparent parrot application icon, displayed in Finder, the Dock, and the installed application.
 
-移除专注计时、番茄奖励和投喂功能及其相关菜单、动画与提示。专注于桌面陪伴与动画表情。
+Removes the focus timer, Pomodoro rewards, feeding functionality, and their associated menus, animations, and notifications. The application now focuses on desktop companionship and animated expressions.
 
-- 内置本次发布的全部 9 个 GIF 表情，首次启动自动加入列表。
-- 右键「切换表情」选择表情；支持一次导入多个 GIF / PNG。
-- 表情右侧的「×」可删除；「批量删除…」支持勾选、全选、取消全选和数量提示。
-- 动画默认半速播放；右键「动画速度」可选 0.25× / 0.5× / 0.75× / 1×。
-- 保留 GIF 透明背景及原始帧序，速度设置和表情选择在重启后保留。
-- 修复“减少动态效果”导致 GIF 静止的问题。
+- Includes all 9 GIF expressions from this release, automatically added to the expression list on the first launch.
+- Right-click and select "Switch Expression" to choose an expression. Supports importing multiple GIF / PNG files at once.
+- Click the "×" next to an expression to delete it. "Batch Delete..." supports multiple selections, Select All, Deselect All, and selection counts.
+- Animations play at half speed by default. Select 0.25× / 0.5× / 0.75× / 1× under "Animation Speed" in the right-click menu.
+- Preserves GIF transparency and original frame sequences. Playback speed and expression selections persist across application restarts.
+- Fixes an issue where the macOS "Reduce Motion" setting caused GIF animations to freeze.
 
-完整记录见 [CHANGELOG.md](CHANGELOG.md)，发布说明见 [v1.2.2](docs/releases/v1.2.2.md)。
+See [CHANGELOG.md](CHANGELOG.md) for the complete changelog and [v1.2.2](docs/releases/v1.2.2.md) for release notes.
 
-## 使用
+## Usage
 
-- 拖动宠物：移动位置。
-- 单击：打开 ChatGPT 网页。
-- 右键：切换/导入/删除表情、调整速度、调整大小、隐藏或退出。
-- 动画表情不叠加原版高光和呼吸摇摆；可切回「原版形象」。
+- Drag the pet: Move it around the desktop.
+- Single-click: Open the ChatGPT website.
+- Right-click: Switch, import, or delete expressions; adjust animation speed and size; hide or quit the application.
+- Animated expressions do not apply the original character's highlight effects or breathing animations. You can switch back to the "Original Character" at any time.
 
-默认启用右键菜单中的「省电模式（推荐）」，动画最多 12 次/秒更新，系统低电量模式下最多 6 次/秒；关闭省电模式可恢复最多 30 次/秒。按 GIF 下一帧时间安排单次计时器，同一帧不重复刷新，也不每帧重建根视图。静态 PNG 不启用动画计时器。
+"Power Saving Mode (Recommended)" is enabled by default in the right-click menu. Animation updates are limited to 12 times per second, or 6 times per second when the system is in Low Power Mode. Disabling Power Saving Mode restores a maximum of 30 updates per second.
 
-隐藏、被完全遮挡、锁屏或屏幕休眠时停止驱动帧。导入限制：最多 1000 帧、单帧最大 4096×4096、解码 RGBA 总量不超过 256 MB。
+The application schedules one-shot timers based on the timing of the next GIF frame, avoids redundant refreshes of identical frames, and does not rebuild the root view for every frame. Static PNG expressions do not activate animation timers.
 
-## 本次内置表情
+Frame updates are suspended when the pet is hidden or fully occluded, or when the screen is locked or asleep.
+
+Import limits: a maximum of 1,000 frames, a maximum resolution of 4096×4096 per frame, and a total decoded RGBA memory limit of 256 MB.
+
+## Built-in Expressions
 
 - 10W_PNGTuber 加载中_2026-10-13-08-59-36
 - 10W_记录 1_2026-10-13-08-58-56
@@ -69,13 +78,13 @@ Windows 适配保持 macOS v1.2.2 的全部现有功能，共用同一套 9 个�
 - 10W_加载(睡觉)_2026-10-13-08-57-19
 - 10W_主意_2026-10-13-08-56-11
 
-表情复制到 `~/Library/Application Support/MacPet/Expressions/`。删除只将应用管理的副本移入废纸篓，不影响导入来源。内置表情首次加入后，用户删除的内容不会在重启时自动恢复。原版形象保留作为兜底。
+Expressions are copied to `~/Library/Application Support/MacPet/Expressions/`. Deleting an expression only moves the application-managed copy to the Trash and does not affect the original imported file. Once built-in expressions have been added for the first time, expressions deleted by the user will not be automatically restored upon restart. The original character remains available as a fallback.
 
-发行包仅包含应用与表情资源，不包含作者的窗口位置或个人偏好。
+Release packages contain only the application and expression assets, excluding the author's window positions and personal preferences.
 
-## 从源码构建
+## Build from Source
 
-需要 macOS 14+、Swift 6 和 Command Line Tools。
+Requires macOS 14+, Swift 6, and Command Line Tools.
 
 ```bash
 cd MacPet
@@ -83,18 +92,20 @@ cd MacPet
 ./scripts/make_app.sh
 ```
 
-构建通用版并生成 ZIP：
+Build the universal version and generate a ZIP archive:
 
 ```bash
 ./scripts/package_release.sh
 ```
 
-如果 Swift 6.4 默认构建引擎报模块缓存错误，可传 `--build-system native`，例如 `./scripts/make_app.sh --build-system native`。该选项是当前工具链兼容方案。
+If the default Swift 6.4 build engine encounters module cache errors, pass `--build-system native`, for example, `./scripts/make_app.sh --build-system native`. This option serves as a compatibility workaround for the current toolchain.
 
-发行包验证：`MacPet.app/Contents/MacOS/MacPet --verify-release`，使用隔离的临时目录和偏好，不修改现有表情。
+Release package verification: `MacPet.app/Contents/MacOS/MacPet --verify-release`. Verification uses isolated temporary directories and preferences without modifying existing expressions.
 
-## 许可与署名
+## License and Attribution
 
-仅供个人、非商业使用，禁止商用，详见 [LICENSE](LICENSE)。
+For personal, non-commercial use only. Commercial use is prohibited. See [LICENSE](LICENSE) for details.
 
-原版形象根据哔哩哔哩 UP 主 [初风y不行](https://space.bilibili.com/651923923/) 的 Q 版形象改编,其余内置形象以及其表情来自哔哩哔哩up主[午夜Mid是150w的鹦鹉](本人），公开使用时必须保留署名。新增动画由项目维护者提供；本项目许可不额外授予第三方角色或素材的商用权利。
+The original character is adapted from the chibi character design of Bilibili content creator [初风y不行](https://space.bilibili.com/651923923/). All other built-in characters and their expressions are provided by Bilibili content creator 午夜Mid是150w的鹦鹉 (myself). Attribution must be retained in any public use.
+
+Additional animations are provided by the project maintainer. The project license does not grant any additional commercial usage rights to third-party characters or assets.
